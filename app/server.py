@@ -20,7 +20,7 @@ import httpx
 from mcp.server.fastmcp import FastMCP
 
 HERE = Path(__file__).parent
-GATEWAY_URL = os.getenv("GATEWAY_URL", "http://inquiry-gateway:8000/api/v1/inquiries")
+GATEWAY_URL = os.getenv("GATEWAY_URL", "http://inquiry-gateway:3000/api/v1/inquiries")
 GATEWAY_TOKEN = os.getenv("GATEWAY_TOKEN", "")
 
 SOURCE = (
