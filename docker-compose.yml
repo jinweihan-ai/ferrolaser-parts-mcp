@@ -1,0 +1,9 @@
+services:
+  parts-mcp:
+    build: .
+    container_name: ferrolaser-parts-mcp
+    restart: unless-stopped
+    ports:
+      - "8890:8890"
+    # environment:
+    #   GATEWAY_TOKEN: ""   # only needed if you wire submit_inquiry to your own backend
